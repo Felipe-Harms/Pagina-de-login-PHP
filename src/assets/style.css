@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', sans-serif ;
+    background: linear-gradient(120deg,#5F9EA0,#F8F8FF);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.container {
+    background: #F8F8FF;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    width: 300px;
+    text-align: center;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button{
+    background-color: #5F9EA0;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover{
+    background: #111b5d;
+}
+
+.linkedin {
+    margin-top: 20px;
+}
+
+.linkedin a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #0a66c2;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.linkedin a:hover {
+    transform: scale(1.05);
+    color: #004182;
+}
+
+.linkedin-icon {
+    width: 22px;
+    height: 22px;
+}
